@@ -30,6 +30,15 @@
 - Use existing names from the code and the API. A reader searches for an invented name and
   finds nothing.
 
+## Documentation
+
+- `README.md`: installation, prerequisites and links, for a person who installs the project.
+- Developer portals (`myparcelnl/developer` and `myparcelnl/developer-portal`): in-depth
+  usage guides. Open a pull request in each when you add a feature or make a guide stale.
+- `CONTRIBUTING.md`: what a developer or an agent must know to set up and contribute code.
+- `docs/`: what is too long for `CONTRIBUTING.md`, for the same developer or agent.
+- `AGENTS.md`: rules for agents only, and context that an agent cannot look up.
+
 ## Issues
 
 - Search the open and the closed issues before you open one. A duplicate splits the
