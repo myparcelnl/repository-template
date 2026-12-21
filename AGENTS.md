@@ -9,8 +9,8 @@
 - Follow the coding standards that the repository configures, such as its ESLint, Prettier
   and PHP CS configs. Where no config enforces a standard, follow the existing style of the
   code. A change in another style hides the real change in the diff.
-<!-- One line for each skill in `.claude/skills/`. Delete this comment and the line when the repository has no skill. -->
-- Read `.claude/skills/[name]/SKILL.md` before you [task, for example "run the tests in Docker"].
+<!-- One line for each skill in `.agents/skills/`. Delete this comment and the line when the repository has no skill. -->
+- Read `.agents/skills/[name]/SKILL.md` before you [task, for example "run the tests in Docker"].
 
 <!-- Keep this section when one of these is true. 1: this repository uses another myparcelnl repository at runtime. List those in the table, and leave out a repository that gives only the CI, lint, code style or release config. 2: other myparcelnl repositories use this library. Add one sentence that says what kind of project uses it, without the names of the projects, and that a change to its public API is a breaking change for them. Delete the table when it has no rows. Delete this comment, and the section when neither is true. -->
 ### MyParcel stack
