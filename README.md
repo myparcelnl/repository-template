@@ -11,7 +11,11 @@ Before the first pull request:
 5. In "Documentation" of AGENTS.md, name a developer portal only when it has a page about
    this project. When none has one, delete that bullet, put the usage docs in README.md,
    and say so in the README.md bullet.
-6. Delete this comment.
+6. When this repository has a skill, put it in .agents/skills/[name]/, with a SKILL.md that
+   follows https://agentskills.io/specification. .claude/skills is a symlink to
+   .agents/skills, so that Claude Code loads the same skills. Keep the folder and the
+   symlink, also when the repository has no skill.
+7. Delete this comment.
 -->
 
 # [Project name]
