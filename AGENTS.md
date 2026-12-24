@@ -5,14 +5,14 @@
 - Read `README.md` for what this project does and who uses it.
 - Read `CONTRIBUTING.md` before you change a file, open an issue or open a pull request.
   Follow every rule and workflow that it defines, also for code and development.
-  Developers and agents follow the same rules, so this file does not repeat them.
+  Developers and agents follow the same rules. This file repeats only what agents often break.
 - Follow the coding standards that the repository configures, such as its ESLint, Prettier
   and PHP CS configs. Where no config enforces a standard, follow the existing style of the
   code. A change in another style hides the real change in the diff.
 <!-- One line for each skill in `.agents/skills/`. Delete this comment and the line when the repository has no skill. -->
 - Read `.agents/skills/[name]/SKILL.md` before you [task, for example "run the tests in Docker"].
 
-<!-- Keep this section when one of these is true. 1: this repository uses another myparcelnl repository at runtime. List those in the table, and leave out a repository that gives only the CI, lint, code style or release config. 2: other myparcelnl repositories use this library. Add one sentence that says what kind of project uses it, without the names of the projects, and that a change to its public API is a breaking change for them. Delete the table when it has no rows. Delete this comment, and the section when neither is true. -->
+<!-- Keep this section when one of these is true. 1: this repository uses another myparcelnl repository at runtime. List those in the table, and leave out a repository that gives only the CI, lint, code style or release config. 2: other myparcelnl repositories use this library. Add one sentence that says what kind of project uses it, without the names of the projects, and that a change to its public API can be a breaking change for them. Delete the table when it has no rows. Delete this comment, and the section when neither is true. -->
 ### MyParcel stack
 
 | Repository | What this project uses it for |
@@ -37,7 +37,7 @@
   usage guides. Open a pull request in each when you add a feature or make a guide stale.
 - `CONTRIBUTING.md`: what a developer or an agent must know to set up and contribute code.
 - `docs/`: what is too long for `CONTRIBUTING.md`, for the same developer or agent.
-- `AGENTS.md`: rules for agents only, and context that an agent cannot look up.
+- `AGENTS.md`: rules that only agents need or often break, and context they cannot look up.
 
 ## Issues
 
@@ -72,21 +72,21 @@
   `Repository.pullRequestTemplates` returns the template that applies. The template gives
   the reviewer each pull request in the same order.
 - When the change breaks code that uses this project, end the body with `BREAKING CHANGE:`
-  and what breaks. Put nothing below it: the release tooling adds all text after it to the
-  changelog and makes a major release.
+  and what breaks. Put nothing below it: all text after it goes in the changelog. Check the
+  release config first: use a type that makes a major release and shows in the changelog.
 - Keep a pull request small: one change per pull request, and nothing outside the scope of
   its issue. A reviewer cannot approve a change that the issue does not ask for.
 - Put pull requests that build on each other in a GitHub stack with
-  [`gh stack`](https://gh.io/stacks). A stack shows the reviewer the order, and each pull
-  request shows only its own diff.
+  [`gh stack`](https://gh.io/stacks), so that the reviewer sees the order. A stack does not
+  work from a fork: there, name the other pull request in a `Depends on <url>` line.
 
 ## AI disclaimer
 
-Required on every GitHub issue and every pull request from a developer outside MyParcel
-when an AI agent wrote a part of it. The maintainers review text from an agent in a
-different way than text from a person. The disclaimer says that an AI agent wrote it, which
-parts a person wrote, and if a person reviewed it. Put it as the last block of an issue. In
-a pull request, put it below the references and above `BREAKING CHANGE:`.
+Required on every GitHub issue and every pull request when an AI agent wrote a part of it.
+The maintainers review text from an agent in a different way than text from a person. The
+disclaimer says that an AI agent wrote it, which parts a person wrote, and if a person
+reviewed it. Put it as the last block of an issue. In a pull request, put it below the
+references and above `BREAKING CHANGE:`.
 
 ```
 > [!NOTE]

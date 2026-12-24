@@ -10,11 +10,16 @@
 - **Create your branch from `main`.** When the problem occurs only in an older major
   version, create the branch from the branch of that version, such as `10.x`, and open the
   pull request against that branch.
+- **Keep your pull request small and about one subject.** That makes it easier to review.
 - **The title of the pull request is a [conventional commit]**, such as
   `fix(checkout): fix the missing delivery date`. We squash a pull request into one commit.
   The release tooling reads the title to make the release and the changelog.
 - **Run the tests before you open the pull request.** A pull request with a failed test is
   not reviewed.
+- **Report a security vulnerability in private.** Send an email to security@myparcel.nl, and do
+  not open a public issue.
+- **Please write in English**, so that everyone can understand it. An issue in Dutch is fine
+  too.
 
 ## Set up the project
 

@@ -6,8 +6,9 @@ Before the first pull request:
 3. Make each example correct for the language and the tools of this project, such as the
    names of the configs in AGENTS.md and the pull request title in CONTRIBUTING.md.
 4. Keep AGENTS.md under 100 lines. A rule that you add for this repository goes in
-   CONTRIBUTING.md, not in AGENTS.md. Text that is too long for CONTRIBUTING.md goes in a
-   page in docs/, for the same reader, with a link from CONTRIBUTING.md.
+   CONTRIBUTING.md, or in AGENTS.md when only agents need it. Text that is too long for
+   CONTRIBUTING.md goes in a page in docs/, for the same reader, with a link from
+   CONTRIBUTING.md.
 5. In "Documentation" of AGENTS.md, name a developer portal only when it has a page about
    this project. When none has one, delete that bullet, put the usage docs in README.md,
    and say so in the README.md bullet.
